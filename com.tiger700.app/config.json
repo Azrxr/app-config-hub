@@ -1,12 +1,11 @@
 {
-  "is_ads_enabled": false,
+  "is_ads_enabled": true,
   "show_on_first_open": false,
   "skip_duration_seconds": 10,
   "trigger_strategy": "after_seconds",
   "trigger_clicks_count": 10000,
   "trigger_seconds_delay": 259200,
   "active_campaigns": [],
-  "title": "Tiger700",
   "event_sdk": {
     "google": {
       "is_active": false,
@@ -27,5 +26,6 @@
       "stage": "sandbox"
     }
   },
+  "title": "Tiger700",
   "icon_url": "https://cdn.phototourl.com/anon/2026-12-13-24d22ed2-8e9e-4ccb-a14a-f0aa36a6bd9f.png"
 }
