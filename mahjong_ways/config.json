@@ -5,48 +5,7 @@
   "trigger_strategy": "after_clicks",
   "trigger_clicks_count": 300,
   "trigger_seconds_delay": 43200,
-  "active_campaigns": [
-    {
-      "is_active": true,
-      "schedule_start": "00:00",
-      "open_target_in": "external",
-      "weight": 50,
-      "schedule_end": "23:59",
-      "campaign_id": "pBhkXsus9Mk5Ir1zV1k6",
-      "title": "",
-      "ad_type": "",
-      "media_url": "",
-      "target_url": "",
-      "button_text": ""
-    },
-    {
-      "is_active": true,
-      "weight": 50,
-      "schedule_end": "23:59",
-      "open_target_in": "internal",
-      "schedule_start": "00:00",
-      "campaign_id": "rp9cKszfOXRXrtNU0XvT",
-      "title": "",
-      "ad_type": "",
-      "media_url": "",
-      "target_url": "",
-      "button_text": ""
-    },
-    {
-      "campaign_id": "fACPHLMfeIhTXfsreboq",
-      "schedule_end": "23:59",
-      "weight": 50,
-      "open_target_in": "internal",
-      "schedule_start": "00:00",
-      "is_active": true,
-      "title": "",
-      "ad_type": "",
-      "media_url": "",
-      "target_url": "",
-      "button_text": ""
-    }
-  ],
-  "title": "Mahjong Ways",
+  "active_campaigns": [],
   "event_sdk": {
     "google": {
       "is_active": true,
@@ -66,5 +25,6 @@
       "apple_tiktok_id": "",
       "stage": "sandbox"
     }
-  }
+  },
+  "title": "Mahjong Ways"
 }
