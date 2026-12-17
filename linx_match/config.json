@@ -7,12 +7,12 @@
   "trigger_seconds_delay": 43200,
   "active_campaigns": [
     {
-      "open_target_in": "internal",
       "is_active": true,
-      "schedule_end": "23:59",
-      "schedule_start": "00:00",
-      "campaign_id": "DHbB8PWVWJlroifIJCNE",
       "weight": 50,
+      "schedule_start": "00:00",
+      "schedule_end": "23:59",
+      "open_target_in": "internal",
+      "campaign_id": "DHbB8PWVWJlroifIJCNE",
       "title": "BISA SEMOGA",
       "ad_type": "image",
       "media_url": "https://keropi21.xyz/Polbanner/masuk.jpeg",
