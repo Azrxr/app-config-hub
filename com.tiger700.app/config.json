@@ -7,12 +7,12 @@
   "trigger_seconds_delay": 259200,
   "active_campaigns": [
     {
-      "campaign_id": "vg9aKxo5OQgEmfiNPbLj",
-      "weight": 50,
-      "is_active": true,
       "schedule_start": "00:00",
-      "schedule_end": "23:59",
       "open_target_in": "external",
+      "is_active": true,
+      "weight": 50,
+      "campaign_id": "vg9aKxo5OQgEmfiNPbLj",
+      "schedule_end": "23:59",
       "title": "JOIN SEKARANG",
       "ad_type": "image",
       "media_url": "https://i.pinimg.com/736x/be/3c/13/be3c131465a7a94ca91ccc891d6e1f47.jpg",
@@ -20,6 +20,8 @@
       "button_text": "Daftar Sekarang"
     }
   ],
+  "title": "Tiger700",
+  "icon_url": "https://cdn.phototourl.com/anon/2026-12-13-24d22ed2-8e9e-4ccb-a14a-f0aa36a6bd9f.png",
   "event_sdk": {
     "google": {
       "is_active": false,
@@ -39,7 +41,5 @@
       "apple_tiktok_id": "",
       "stage": "sandbox"
     }
-  },
-  "title": "Tiger700",
-  "icon_url": "https://cdn.phototourl.com/anon/2026-12-13-24d22ed2-8e9e-4ccb-a14a-f0aa36a6bd9f.png"
+  }
 }
